@@ -68,6 +68,8 @@
 - CI 구축(테스트, 린트, 타입체크)
 - CD 구축(pre-release, release, Storybook)
 
+<br />
+
 ## 참고
 - https://tech.kakao.com/posts/611
 - https://www.youtube.com/watch?v=I5777LqYDP8
